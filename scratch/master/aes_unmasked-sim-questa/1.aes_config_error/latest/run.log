@@ -1,0 +1,1997 @@
+[Executing]:
+make -f /home/kthakkar/opentitan/hw/dv/tools/dvsim/sim.mk run build_seed=None post_run_cmds='' pre_run_cmds='' proj_root=/home/kthakkar/opentitan run_cmd='/cadtools/mentor/Questa_2025.2/questasim/linux_x86_64/qrun -simulate' run_dir=/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/1.aes_config_error/latest run_opts='+uvm_set_verbosity=uvm_test_top.env.scoreboard,_ALL_,UVM_MEDIUM,run +cdc_instrumentation_enabled=1 +UVM_NO_RELNOTES +UVM_VERBOSITY=UVM_LOW -outdir /home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/default/qrun.out -sv_lib /cadtools/mentor/Questa_2025.2/questasim/uvm-1.2/linux_x86_64/uvm_dpi -sv_seed 14 -suppress vsim-8323 -permit_unmatched_virtual_intf +UVM_TESTNAME=aes_config_error_test +UVM_TEST_SEQ=aes_stress_vseq -do /home/kthakkar/opentitan/hw/dv/tools/questa/sim.tcl -ldflags -lcrypto' seed=14 sw_build_cmd='python /home/kthakkar/opentitan/util/py/scripts/build_sw_collateral_for_sim.py --sw-images='"'"''"'"' --sw-build-opts='"'"''"'"' --sw-build-device= --seed=14 --run-dir=/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/1.aes_config_error/latest' sw_build_device='' sw_build_opts='' sw_images='' uvm_test=aes_config_error_test uvm_test_seq=aes_stress_vseq
+
+
+[make]: pre_run
+mkdir -p /home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/1.aes_config_error/latest
+
+[make]: sw_build
+
+[make]: simulate
+cd /home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/1.aes_config_error/latest && /cadtools/mentor/Questa_2025.2/questasim/linux_x86_64/qrun -simulate +uvm_set_verbosity=uvm_test_top.env.scoreboard,_ALL_,UVM_MEDIUM,run +cdc_instrumentation_enabled=1 +UVM_NO_RELNOTES +UVM_VERBOSITY=UVM_LOW -outdir /home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/default/qrun.out -sv_lib /cadtools/mentor/Questa_2025.2/questasim/uvm-1.2/linux_x86_64/uvm_dpi -sv_seed 14 -suppress vsim-8323 -permit_unmatched_virtual_intf +UVM_TESTNAME=aes_config_error_test +UVM_TEST_SEQ=aes_stress_vseq -do /home/kthakkar/opentitan/hw/dv/tools/questa/sim.tcl -ldflags -lcrypto
+QuestaSim-64 qrun 2025.2 Utility 2025.05 May 31 2025
+Start time: 17:20:31 on Sep 29,2026
+qrun -simulate "+uvm_set_verbosity=uvm_test_top.env.scoreboard,_ALL_,UVM_MEDIUM,run" "+cdc_instrumentation_enabled=1" "+UVM_NO_RELNOTES" "+UVM_VERBOSITY=UVM_LOW" -outdir /home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/default/qrun.out -sv_lib /cadtools/mentor/Questa_2025.2/questasim/uvm-1.2/linux_x86_64/uvm_dpi -sv_seed 14 -suppress vsim-8323 -permit_unmatched_virtual_intf "+UVM_TESTNAME=aes_config_error_test" "+UVM_TEST_SEQ=aes_stress_vseq" -do "/home/kthakkar/opentitan/hw/dv/tools/questa/sim.tcl" -ldflags "-lcrypto" 
+** Note: (qrun-220) '/cadtools/mentor/Questa_2025.2/questasim/linux_x86_64/../modelsim.ini' is used as the ini file.
+Reading pref.tcl
+
+# 2025.2
+
+# ** Note: (vsim-220) '/cadtools/mentor/Questa_2025.2/questasim/linux_x86_64/../modelsim.ini' is used as the ini file.
+# vsim "+uvm_set_verbosity=uvm_test_top.env.scoreboard,_ALL_,UVM_MEDIUM,run" "+cdc_instrumentation_enabled=1" "+UVM_NO_RELNOTES" "+UVM_VERBOSITY=UVM_LOW" -sv_lib /cadtools/mentor/Questa_2025.2/questasim/uvm-1.2/linux_x86_64/uvm_dpi -sv_seed 14 -permit_unmatched_virtual_intf "+UVM_TESTNAME=aes_config_error_test" "+UVM_TEST_SEQ=aes_stress_vseq" -ldflags "-lcrypto" -lib /home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/default/qrun.out/work -c -do "/home/kthakkar/opentitan/hw/dv/tools/questa/sim.tcl" -statslog /home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/default/qrun.out/stats_log qrun_opt -suppress 8323 -appendlog -l qrun.log 
+# Start time: 17:20:32 on Sep 29,2026
+# Loading /tmp/kthakkar@VFSRV02_dpi_2945073/linux_x86_64_gcc-10.3.0/export_tramp.so
+# //  Questa Sim-64
+# //  Version 2025.2 linux_x86_64 May 31 2025
+# //
+# // Unpublished work. Copyright 2025 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.uvm_pkg_sv_unit(fast)
+# Loading work.aes_bind(fast)
+# Loading work.prim_mubi_pkg(fast)
+# Loading work.aes_cov_bind(fast)
+# Loading work.sec_cm_prim_sparse_fsm_flop_bind(fast)
+# Loading work.sec_cm_prim_onehot_check_bind(fast)
+# ** Note: (vsim-8785) UVM-aware debugging capabilities will be disabled since no compiled "questa_uvm_pkg" can be found.
+# This also means that later if you turn on UVM-aware debugging your debug simulations may have
+# different random seeds from your non-debug simulations.
+# Loading work.keymgr_dpe_reg_pkg(fast)
+# Loading work.keymgr_dpe_pkg(fast)
+# Loading work.key_sideload_if(fast)
+# Loading work.clk_rst_if(fast)
+# Loading work.pins_if(fast)
+# Loading work.aes_reseed_if(fast)
+# Loading work.aes_masking_reseed_if(fast)
+# Loading work.force_if(fast)
+# Loading work.fi_control_if(fast)
+# Loading work.fi_cipher_if(fast)
+# Loading work.fi_ctr_fsm_if(fast)
+# Loading work.fi_ghash_if(fast)
+# Loading work.fi_core_if(fast)
+# Loading work.aes_cov_if(fast)
+# Loading work.rst_shadowed_if(fast)
+# Loading work.prim_util_pkg(fast)
+# Loading work.aes_reg_pkg(fast)
+# Loading work.aes_pkg(fast)
+# Loading work.tl_if(fast)
+# Loading work.alert_if(fast)
+# Loading work.push_pull_if(fast)
+# Loading work.uvm_pkg(fast)
+# Loading work.nist_vectors_gcm_pkg(fast)
+# Loading work.nist_vectors_pkg(fast)
+# Loading work.aes_model_dpi_pkg(fast)
+# Loading work.dv_test_status_pkg(fast)
+# Loading work.str_utils_pkg(fast)
+# Loading work.top_pkg(fast)
+# Loading work.bus_params_pkg(fast)
+# Loading work.dv_utils_pkg(fast)
+# Loading work.dv_base_agent_pkg(fast)
+# Loading work.dv_base_reg_pkg(fast)
+# Loading work.csr_utils_pkg(fast)
+# Loading work.dv_lib_pkg(fast)
+# Loading work.key_sideload_agent_pkg(fast)
+# Loading work.aes_ral_pkg(fast)
+# Loading work.lc_ctrl_reg_pkg(fast)
+# Loading work.lc_ctrl_state_pkg(fast)
+# Loading work.lc_ctrl_pkg(fast)
+# Loading work.prim_alert_pkg(fast)
+# Loading work.sec_cm_pkg(fast)
+# Loading work.push_pull_agent_pkg(fast)
+# Loading work.alert_agent_pkg(fast)
+# Loading work.mem_model_pkg(fast)
+# Loading work.prim_secded_pkg(fast)
+# Loading work.tlul_pkg(fast)
+# Loading work.tl_agent_pkg(fast)
+# Loading work.cip_base_pkg(fast)
+# Loading work.aes_env_pkg(fast)
+# Loading work.aes_err_injection_bind(fast)
+# Loading work.aes_test_pkg(fast)
+# Loading work.tb(fast)
+# Loading work.common_ifs_pkg(fast)
+# Loading work.clk_rst_if(fast__2)
+# Loading work.rst_shadowed_if(fast__2)
+# Loading work.pins_if(fast__4)
+# Loading work.pins_if(fast__5)
+# Loading work.tl_if(fast__2)
+# Loading work.key_sideload_if(fast__2)
+# Loading work.entropy_src_pkg(fast)
+# Loading work.csrng_reg_pkg(fast)
+# Loading work.csrng_pkg(fast)
+# Loading work.edn_pkg(fast)
+# Loading work.aes(fast)
+# Loading work.prim_subreg_pkg(fast)
+# Loading work.aes_reg_top(fast)
+# Loading work.tlul_cmd_intg_chk(fast)
+# Loading work.prim_secded_inv_64_57_dec(fast)
+# Loading work.tlul_data_integ_dec(fast)
+# Loading work.prim_secded_inv_39_32_dec(fast)
+# Loading work.prim_reg_we_check(fast)
+# Loading work.prim_buf(fast)
+# Loading work.prim_onehot_check(fast)
+# Loading work.prim_onehot_check_if(fast__1)
+# Loading work.tlul_rsp_intg_gen(fast)
+# Loading work.prim_secded_inv_64_57_enc(fast)
+# Loading work.tlul_data_integ_enc(fast)
+# Loading work.prim_secded_inv_39_32_enc(fast)
+# Loading work.tlul_adapter_reg(fast)
+# Loading work.tlul_rsp_intg_gen(fast__1)
+# Loading work.tlul_err(fast)
+# Loading work.prim_subreg_ext(fast)
+# Loading work.prim_subreg_ext(fast__1)
+# Loading work.prim_flop(fast)
+# Loading work.prim_subreg(fast)
+# Loading work.prim_subreg_arb(fast)
+# Loading work.prim_subreg_ext(fast__2)
+# Loading work.prim_subreg_ext(fast__3)
+# Loading work.prim_subreg_ext(fast__4)
+# Loading work.prim_subreg_shadow(fast)
+# Loading work.prim_subreg_arb(fast__1)
+# Loading work.prim_subreg(fast__1)
+# Loading work.prim_subreg_shadow(fast__1)
+# Loading work.prim_subreg(fast__2)
+# Loading work.prim_subreg(fast__3)
+# Loading work.prim_subreg_arb(fast__2)
+# Loading work.prim_subreg(fast__4)
+# Loading work.prim_subreg_arb(fast__3)
+# Loading work.prim_subreg(fast__5)
+# Loading work.prim_subreg(fast__6)
+# Loading work.prim_subreg_arb(fast__4)
+# Loading work.prim_subreg_ext(fast__5)
+# Loading work.prim_lc_sync(fast)
+# Loading work.prim_flop_2sync(fast)
+# Loading work.prim_cdc_rand_delay(fast)
+# Loading work.prim_flop(fast__1)
+# Loading work.prim_sec_anchor_buf(fast)
+# Loading work.prim_buf(fast__1)
+# Loading work.prim_sync_reqack_data(fast)
+# Loading work.prim_sync_reqack(fast)
+# Loading work.prim_flop_2sync(fast__1)
+# Loading work.prim_cdc_rand_delay(fast__1)
+# Loading work.aes_core(fast)
+# Loading work.aes_prng_clearing(fast)
+# Loading work.prim_cipher_pkg(fast)
+# Loading work.prim_lfsr(fast)
+# Loading work.prim_sec_anchor_buf(fast__1)
+# Loading work.prim_buf(fast__2)
+# Loading work.prim_sec_anchor_buf(fast__2)
+# Loading work.prim_buf(fast__3)
+# Loading work.aes_ctr(fast)
+# Loading work.aes_sel_buf_chk(fast)
+# Loading work.prim_buf(fast__4)
+# Loading work.aes_ctr_fsm_p(fast)
+# Loading work.prim_buf(fast__5)
+# Loading work.aes_ctr_fsm(fast)
+# Loading work.prim_sparse_fsm_flop(fast)
+# Loading work.prim_flop(fast__2)
+# Loading work.prim_sparse_fsm_flop_if(fast__1)
+# Loading work.signal_force(fast)
+# Loading work.force_if(fast__4)
+# Loading work.fi_ctr_fsm_wrapper(fast)
+# Loading work.fi_ctr_fsm_if(fast__2)
+# Loading work.prim_buf(fast__6)
+# Loading work.aes_ctr_fsm_n(fast)
+# Loading work.prim_buf(fast__7)
+# Loading work.aes_cipher_core(fast)
+# Loading work.aes_sub_bytes(fast)
+# Loading work.aes_sel_buf_chk(fast__1)
+# Loading work.prim_sec_anchor_buf(fast__3)
+# Loading work.aes_sbox(fast)
+# Loading work.aes_sbox_canright_pkg(fast)
+# Loading work.aes_sbox_canright(fast)
+# Loading work.aes_shift_rows(fast)
+# Loading work.aes_mix_columns(fast)
+# Loading work.aes_mix_single_column(fast)
+# Loading work.aes_key_expand(fast)
+# Loading work.aes_cipher_control(fast)
+# Loading work.aes_cipher_control_fsm_p(fast)
+# Loading work.prim_buf(fast__8)
+# Loading work.aes_cipher_control_fsm(fast)
+# Loading work.prim_sparse_fsm_flop(fast__1)
+# Loading work.prim_flop(fast__3)
+# Loading work.prim_sparse_fsm_flop_if(fast__2)
+# Loading work.signal_force(fast__1)
+# Loading work.force_if(fast__5)
+# Loading work.fi_cipher_fsm_wrapper(fast)
+# Loading work.fi_cipher_if(fast__2)
+# Loading work.prim_buf(fast__9)
+# Loading work.aes_cipher_control_fsm_n(fast)
+# Loading work.prim_flop(fast__4)
+# Loading work.aes_sel_buf_chk(fast__2)
+# Loading work.prim_sec_anchor_buf(fast__4)
+# Loading work.prim_buf(fast__10)
+# Loading work.aes_sel_buf_chk(fast__3)
+# Loading work.aes_ctrl_reg_shadowed(fast)
+# Loading work.prim_subreg_shadow(fast__2)
+# Loading work.prim_subreg_arb(fast__5)
+# Loading work.prim_subreg(fast__7)
+# Loading work.prim_subreg_shadow(fast__3)
+# Loading work.prim_subreg_arb(fast__6)
+# Loading work.prim_subreg(fast__8)
+# Loading work.prim_subreg_shadow(fast__4)
+# Loading work.prim_subreg_arb(fast__7)
+# Loading work.prim_subreg(fast__9)
+# Loading work.prim_subreg_shadow(fast__5)
+# Loading work.aes_ctrl_gcm_reg_shadowed(fast)
+# Loading work.aes_control(fast)
+# Loading work.aes_control_fsm_p(fast)
+# Loading work.prim_buf(fast__11)
+# Loading work.aes_control_fsm(fast)
+# Loading work.prim_sparse_fsm_flop(fast__2)
+# Loading work.prim_sparse_fsm_flop_if(fast__3)
+# Loading work.aes_reg_status(fast)
+# Loading work.aes_reg_status(fast__1)
+# Loading work.signal_force(fast__2)
+# Loading work.force_if(fast__6)
+# Loading work.fi_control_fsm_wrapper(fast)
+# Loading work.fi_control_if(fast__2)
+# Loading work.prim_buf(fast__12)
+# Loading work.aes_control_fsm_p(fast__1)
+# Loading work.aes_control_fsm(fast__1)
+# Loading work.aes_control_fsm_n(fast)
+# Loading work.aes_sel_buf_chk(fast__4)
+# Loading work.prim_sec_anchor_buf(fast__5)
+# Loading work.prim_buf(fast__13)
+# Loading work.fi_core_wrapper(fast)
+# Loading work.fi_core_if(fast__2)
+# Loading work.prim_alert_sender(fast)
+# Loading work.prim_sec_anchor_buf(fast__6)
+# Loading work.prim_diff_decode(fast)
+# Loading work.prim_flop_2sync(fast__2)
+# Loading work.prim_flop(fast__5)
+# Loading work.prim_sec_anchor_flop(fast)
+# Loading work.prim_flop(fast__6)
+# Loading work.prim_alert_sender(fast__1)
+# Loading work.aes_cov_if(fast__2)
+# Loading work.cip_lc_tx_cov_if(fast__1)
+# Loading work.tlul_assert(fast)
+# Loading work.aes_csr_assert_fpv(fast)
+# Loading work.aes_idle_check(fast)
+# Loading work.aes_reseed_if(fast__2)
+# Loading work.push_pull_if(fast__2)
+# Loading work.alert_if(fast__2)
+# Loading work.clk_rst_if(fast__3)
+# Compiling /tmp/kthakkar@VFSRV02_dpi_2945073/linux_x86_64_gcc-10.3.0/exportwrapper.c
+# Loading /tmp/kthakkar@VFSRV02_dpi_2945073/linux_x86_64_gcc-10.3.0/vsim_auto_compile.so
+# Loading /cadtools/mentor/Questa_2025.2/questasim/uvm-1.2/linux_x86_64/uvm_dpi.so
+# do /home/kthakkar/opentitan/hw/dv/tools/questa/sim.tcl
+# 0
+# 0
+tb.dut.u_aes_core.u_aes_prng_clearing.u_lfsr.p_randomize_default_seed: DefaultSeed = 0xc32d580f74f1713a, DefaultSeedLocal = 0xb9cec0ece1546d2c
+UVM_INFO @ 0 ps: reporter [RNTST] Running test aes_config_error_test...
+UVM_INFO @         0 ps: (aes_env_cfg.sv:196) [cfg] Use KEY MAST: 0
+UVM_INFO @         0 ps: (aes_env_cfg.sv:196) [cfg] Use KEY MAST: 0
+UVM_INFO @         0 ps: (aes_env_cfg.sv:196) [cfg] Use KEY MAST: 0
+** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+   Time: 0 ps  Iteration: 13  Process: /uvm_pkg::uvm_phase::m_run_phases/#FORK#2213_7feff094b9d File: /home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/default/fusesoc-work/src/lowrisc_dv_dv_lib_0/dv_base_env.sv Line: 91
+** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+   Time: 0 ps  Iteration: 55  Process: /cip_base_pkg::cip_base_scoreboard #(aes_ral_pkg::aes_reg_block, aes_env_pkg::aes_env_cfg, aes_env_pkg::aes_env_cov)::check_alerts/#FORK#305_7feff0985fe File: /home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/default/fusesoc-work/src/lowrisc_dv_cip_lib_0/cip_base_scoreboard.sv Line: 320
+** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+   Time: 0 ps  Iteration: 55  Process: /cip_base_pkg::cip_base_scoreboard #(aes_ral_pkg::aes_reg_block, aes_env_pkg::aes_env_cfg, aes_env_pkg::aes_env_cov)::check_alerts/#FORK#305_7feff098681 File: /home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/default/fusesoc-work/src/lowrisc_dv_cip_lib_0/cip_base_scoreboard.sv Line: 320
+1000 ps: (src/lowrisc_dv_aes_err_injection_0.1/fi_ctr_fsm_if.sv:114) [tb.dut.u_aes_core.u_aes_ctr.gen_fsm[0].gen_fsm_p.u_aes_ctr_fsm_i.u_aes_ctr_fsm.u_control_ctr_fsm_fi.fi_if] Creating covergroup aes_ctr_fsm_cg
+1000 ps: (src/lowrisc_dv_aes_err_injection_0.1/fi_ctr_fsm_if.sv:114) [tb.dut.u_aes_core.u_aes_ctr.gen_fsm[1].gen_fsm_p.u_aes_ctr_fsm_i.u_aes_ctr_fsm.u_control_ctr_fsm_fi.fi_if] Creating covergroup aes_ctr_fsm_cg
+1000 ps: (src/lowrisc_dv_aes_err_injection_0.1/fi_ctr_fsm_if.sv:114) [tb.dut.u_aes_core.u_aes_ctr.gen_fsm[2].gen_fsm_n.u_aes_ctr_fsm_i.u_aes_ctr_fsm.u_control_ctr_fsm_fi.fi_if] Creating covergroup aes_ctr_fsm_cg
+1000 ps: (src/lowrisc_dv_aes_err_injection_0.1/fi_cipher_if.sv:241) [tb.dut.u_aes_core.u_aes_cipher_core.u_aes_cipher_control.gen_fsm[0].gen_fsm_p.u_aes_cipher_control_fsm_i.u_aes_cipher_control_fsm.u_control_cipher_fi.fi_if] Creating covergroup aes_cipher_fsm_cg
+1000 ps: (src/lowrisc_dv_aes_err_injection_0.1/fi_cipher_if.sv:241) [tb.dut.u_aes_core.u_aes_cipher_core.u_aes_cipher_control.gen_fsm[1].gen_fsm_p.u_aes_cipher_control_fsm_i.u_aes_cipher_control_fsm.u_control_cipher_fi.fi_if] Creating covergroup aes_cipher_fsm_cg
+1000 ps: (src/lowrisc_dv_aes_err_injection_0.1/fi_cipher_if.sv:241) [tb.dut.u_aes_core.u_aes_cipher_core.u_aes_cipher_control.gen_fsm[2].gen_fsm_n.u_aes_cipher_control_fsm_i.u_aes_cipher_control_fsm.u_control_cipher_fi.fi_if] Creating covergroup aes_cipher_fsm_cg
+1000 ps: (src/lowrisc_dv_aes_err_injection_0.1/fi_control_if.sv:211) [tb.dut.u_aes_core.u_aes_control.gen_fsm[0].gen_fsm_p.u_aes_control_fsm_i.u_aes_control_fsm.u_fi_ctrl_fsm.fi_if] Creating covergroup aes_ctrl_fsm_cg
+1000 ps: (src/lowrisc_dv_aes_err_injection_0.1/fi_control_if.sv:211) [tb.dut.u_aes_core.u_aes_control.gen_fsm[1].gen_fsm_p.u_aes_control_fsm_i.u_aes_control_fsm.u_fi_ctrl_fsm.fi_if] Creating covergroup aes_ctrl_fsm_cg
+1000 ps: (src/lowrisc_dv_aes_err_injection_0.1/fi_control_if.sv:211) [tb.dut.u_aes_core.u_aes_control.gen_fsm[2].gen_fsm_n.u_aes_control_fsm_i.u_aes_control_fsm.u_fi_ctrl_fsm.fi_if] Creating covergroup aes_ctrl_fsm_cg
+1000 ps: (src/lowrisc_dv_aes_err_injection_0.1/fi_core_if.sv:104) [tb.dut.u_aes_core.u_core_fi.fi_if] Creating covergroup aes_core_cg
+1000 ps: (src/lowrisc_dv_aes_cov_0/aes_cov_if.sv:377) [tb.dut.u_aes_cov_if] Creating covergroup aes_aux_regwen_cg
+1000 ps: (src/lowrisc_dv_aes_cov_0/aes_cov_if.sv:378) [tb.dut.u_aes_cov_if] Creating covergroup aes_ctrl_cg
+1000 ps: (src/lowrisc_dv_aes_cov_0/aes_cov_if.sv:379) [tb.dut.u_aes_cov_if] Creating covergroup aes_status_cg
+1000 ps: (src/lowrisc_dv_aes_cov_0/aes_cov_if.sv:380) [tb.dut.u_aes_cov_if] Creating covergroup aes_trigger_cg
+1000 ps: (src/lowrisc_dv_aes_cov_0/aes_cov_if.sv:381) [tb.dut.u_aes_cov_if] Creating covergroup aes_alert_cg
+1000 ps: (src/lowrisc_dv_aes_cov_0/aes_cov_if.sv:382) [tb.dut.u_aes_cov_if] Creating covergroup aes_wr_data_interleave_cg
+1000 ps: (src/lowrisc_dv_aes_cov_0/aes_cov_if.sv:383) [tb.dut.u_aes_cov_if] Creating covergroup aes_rd_data_interleave_cg
+1000 ps: (src/lowrisc_dv_aes_cov_0/aes_cov_if.sv:384) [tb.dut.u_aes_cov_if] Creating covergroup aes_iv_interleave_cg
+1000 ps: (src/lowrisc_dv_aes_cov_0/aes_cov_if.sv:385) [tb.dut.u_aes_cov_if] Creating covergroup aes_key_interleave_cg
+1000 ps: (src/lowrisc_dv_aes_cov_0/aes_cov_if.sv:386) [tb.dut.u_aes_cov_if] Creating covergroup aes_reg_interleave_cg
+** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+   Time: 21180 ps  Iteration: 1  Process: /cip_base_pkg::cip_base_scoreboard #(aes_ral_pkg::aes_reg_block, aes_env_pkg::aes_env_cfg, aes_env_pkg::aes_env_cov)::check_alerts/#FORK#305_7feff098681 File: /home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/default/fusesoc-work/src/lowrisc_dv_cip_lib_0/cip_base_scoreboard.sv Line: 320
+** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+   Time: 21180 ps  Iteration: 1  Process: /cip_base_pkg::cip_base_scoreboard #(aes_ral_pkg::aes_reg_block, aes_env_pkg::aes_env_cfg, aes_env_pkg::aes_env_cov)::check_alerts/#FORK#305_7feff0985fe File: /home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/default/fusesoc-work/src/lowrisc_dv_cip_lib_0/cip_base_scoreboard.sv Line: 320
+** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+   Time: 2289906 ps  Iteration: 3  Process: /cip_base_pkg::cip_base_scoreboard #(aes_ral_pkg::aes_reg_block, aes_env_pkg::aes_env_cfg, aes_env_pkg::aes_env_cov)::check_alerts/#FORK#305_7feff0985fe File: /home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/default/fusesoc-work/src/lowrisc_dv_cip_lib_0/cip_base_scoreboard.sv Line: 320
+** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+   Time: 2289906 ps  Iteration: 3  Process: /cip_base_pkg::cip_base_scoreboard #(aes_ral_pkg::aes_reg_block, aes_env_pkg::aes_env_cfg, aes_env_pkg::aes_env_cov)::check_alerts/#FORK#305_7feff098681 File: /home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/default/fusesoc-work/src/lowrisc_dv_cip_lib_0/cip_base_scoreboard.sv Line: 320
+UVM_INFO @   2998245 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 00
+UVM_INFO @   2998245 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @   3123246 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 10
+UVM_INFO @   3123246 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @   3248247 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 11
+UVM_INFO @   3248247 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @   3331581 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @   3456582 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @   3581583 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @   3623250 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 11
+UVM_INFO @   3623250 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @   3706584 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @   3748251 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - ctrl_shadowed data 1105
+UVM_INFO @   3831585 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @   3956586 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @   4081587 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @   4123254 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - ctrl_aux_shadowed data 01
+UVM_INFO @   4206588 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @   4331589 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @   4456590 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @   4581591 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @   4623258 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - ctrl_aux_shadowed data 01
+UVM_INFO @   4706592 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @   4831593 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @   4956594 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @   5081595 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @   5123262 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - ctrl_aux_shadowed data 01
+UVM_INFO @   5123262 ps: (aes_stress_vseq.sv:13) uvm_test_top.env.virtual_sequencer [uvm_test_top.env.virtual_sequencer.aes_stress_vseq] 
+
+	 ----| STARTING AES MAIN SEQUENCE |----
+ 
+	 ----| AES ENVIRONMENT CONFIG 	 
+	 ----| Max Number of message          10 	 
+	 ----| Min Number of message           3 	 
+	 ----| Max message len          32 bytes 	 
+	 ----| Min message len          16 bytes 	 
+	 ----| Max aad len          32 bytes     	 
+	 ----| Min aad len           0 bytes     	 
+	 ----| Host response speed VerySlow   	 
+	 ----| Reference model:	    OPEN_SSL              	 
+	 ----| num_messages #          10 	 
+	 ----| ECB Weight:          10         	 
+	 ----| CBC Weight:          10         	 
+	 ----| CFB Weight:          10         	 
+	 ----| GCM Weight:           0         	 
+	 ----| OFB Weight:          10         	 
+	 ----| CTR Weight:          10         	 
+	 ----| key mask:   1         	 
+	 ----| inj delay:          948         	 
+
+UVM_INFO @   5123262 ps: (aes_seq_item.sv:159) [aes_sequence_item] Key Mask 1
+UVM_INFO @   5123262 ps: (aes_seq_item.sv:159) [aes_sequence_item] Key Mask 1
+UVM_INFO @   5123262 ps: (aes_seq_item.sv:159) [aes_sequence_item] Key Mask 1
+UVM_INFO @   5206596 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @   5248263 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 11
+UVM_INFO @   5248263 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @   5331597 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @   5373264 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 11
+UVM_INFO @   5373264 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @   5456598 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @   5498265 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 11
+UVM_INFO @   5498265 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @   5581599 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @   5623266 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 11
+UVM_INFO @   5623266 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @   5706600 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @   5831601 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @   5956602 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @   5998269 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 10
+UVM_INFO @   5998269 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @   6081603 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @   6123270 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 10
+UVM_INFO @   6123270 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @   6206604 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @   6248271 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 10
+UVM_INFO @   6248271 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @   6331605 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @   6373272 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 10
+UVM_INFO @   6373272 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @   6456606 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @   6498273 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 11
+UVM_INFO @   6498273 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @   6581607 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @   6664941 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @   6748275 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @   6831609 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @   6914943 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @   6998277 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @   7081611 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @   7164945 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @   7248279 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @   7331613 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @   7414947 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @   7498281 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @   7581615 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @   7664949 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @   7748283 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @   7831617 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @   7914951 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @   7998285 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @   8081619 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @   8164953 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @   8248287 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @   8289954 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 11
+UVM_INFO @   8289954 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @   8373288 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @   8456622 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @   8539956 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @   8623290 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @   8623290 ps: (aes_scoreboard.sv:436) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 AES INPUT ITEM RECEIVED - 
+ 
+	 ----| AES SEQUENCE ITEM                                  |----	 
+	 ----| Item Type:    	 AES_CFG                          |----	 
+	 ----| AES Mode:    	 AES_CBC                          |----	 
+	 ----| Operation:    	 AES_DEC                          |----	 
+	 ----| Key len:    	 192b  	(010)                           |----	 
+	 ----| Key Share 0: 	 4a214978 d031e325 ae9c367b 0c936377 68eb15f7 f60cfb3c 4a9776b1 073c2e87 
+	 ----| Key Share 1: 	 8e1440ec 6d097132 3e1eb7f8 08a68d26 e844a1ee 482ec630 53b1cb84 0d6b3648 
+	 ----| Initialization vector:         	 5d07ab6d aaadcafa cc8a36ae 0d807972 
+	 ----| key_mask: 	 1 |----	  	
+	 ----| Data Length: 	  0 |----	  	
+	 ----| Input data:  	 000000dd0000008c0000005100000090 |----	 
+	 ----| Output data: 	 00000000000000000000000000000000 |----	 
+	 
+	 split message: 0
+UVM_INFO @   8706624 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @   8706624 ps: (aes_scoreboard.sv:410) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| data_in_vld? 0, key clean? 1, IV clean? 1
+UVM_INFO @   8748291 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 00
+UVM_INFO @   8748291 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @   8831625 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @   8831625 ps: (aes_scoreboard.sv:410) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| data_in_vld? 0, key clean? 1, IV clean? 1
+UVM_INFO @   8873292 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 00
+UVM_INFO @   8873292 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @   8956626 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @   8956626 ps: (aes_scoreboard.sv:410) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| data_in_vld? 0, key clean? 1, IV clean? 1
+UVM_INFO @   8998293 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 00
+UVM_INFO @   8998293 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @   9081627 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @   9081627 ps: (aes_scoreboard.sv:410) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| data_in_vld? 0, key clean? 1, IV clean? 1
+UVM_INFO @   9123294 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 00
+UVM_INFO @   9123294 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @   9206628 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @   9206628 ps: (aes_scoreboard.sv:410) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| data_in_vld? 0, key clean? 1, IV clean? 1
+UVM_INFO @   9248295 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 00
+UVM_INFO @   9248295 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @   9331629 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @   9331629 ps: (aes_scoreboard.sv:410) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| data_in_vld? 0, key clean? 1, IV clean? 1
+UVM_INFO @   9373296 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 10
+UVM_INFO @   9373296 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @   9456630 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @   9456630 ps: (aes_scoreboard.sv:410) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| data_in_vld? 0, key clean? 1, IV clean? 1
+UVM_INFO @   9498297 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 10
+UVM_INFO @   9498297 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @   9581631 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @   9581631 ps: (aes_scoreboard.sv:410) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| data_in_vld? 0, key clean? 1, IV clean? 1
+UVM_INFO @   9623298 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 10
+UVM_INFO @   9623298 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @   9706632 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @   9706632 ps: (aes_scoreboard.sv:410) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| data_in_vld? 0, key clean? 1, IV clean? 1
+UVM_INFO @   9748299 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 10
+UVM_INFO @   9748299 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @   9831633 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @   9831633 ps: (aes_scoreboard.sv:410) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| data_in_vld? 0, key clean? 1, IV clean? 1
+UVM_INFO @   9873300 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 19
+UVM_INFO @   9873300 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @   9956634 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @   9956634 ps: (aes_scoreboard.sv:410) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| data_in_vld? 0, key clean? 1, IV clean? 1
+UVM_INFO @   9998301 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - data_out_0 data 5c9fae0f
+UVM_INFO @  10081635 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @  10081635 ps: (aes_scoreboard.sv:410) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| data_in_vld? 0, key clean? 1, IV clean? 1
+UVM_INFO @  10123302 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - data_out_1 data ba1d18db
+UVM_INFO @  10206636 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @  10206636 ps: (aes_scoreboard.sv:410) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| data_in_vld? 0, key clean? 1, IV clean? 1
+UVM_INFO @  10248303 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - data_out_3 data 1e30b195
+UVM_INFO @  10331637 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @  10331637 ps: (aes_scoreboard.sv:410) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| data_in_vld? 0, key clean? 1, IV clean? 1
+UVM_INFO @  10373304 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - data_out_2 data 5ffaaffa
+UVM_INFO @  10373304 ps: (aes_scoreboard.sv:616) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] rebuilding AES_CBC message, adding start item
+UVM_INFO @  10456638 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @  10456638 ps: (aes_scoreboard.sv:410) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| data_in_vld? 0, key clean? 1, IV clean? 1
+UVM_INFO @  10498305 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 11
+UVM_INFO @  10498305 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @  10581639 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @  10581639 ps: (aes_scoreboard.sv:410) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| data_in_vld? 0, key clean? 1, IV clean? 1
+UVM_INFO @  10664973 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @  10664973 ps: (aes_scoreboard.sv:410) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| data_in_vld? 0, key clean? 1, IV clean? 1
+UVM_INFO @  10748307 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @  10748307 ps: (aes_scoreboard.sv:410) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| data_in_vld? 0, key clean? 1, IV clean? 1
+UVM_INFO @  10831641 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @  10831641 ps: (aes_scoreboard.sv:410) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| data_in_vld? 1, key clean? 1, IV clean? 1
+UVM_INFO @  10831641 ps: (aes_scoreboard.sv:436) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 AES INPUT ITEM RECEIVED - 
+ 
+	 ----| AES SEQUENCE ITEM                                  |----	 
+	 ----| Item Type:    	 AES_CFG                          |----	 
+	 ----| AES Mode:    	 AES_CBC                          |----	 
+	 ----| Operation:    	 AES_DEC                          |----	 
+	 ----| Key len:    	 192b  	(010)                           |----	 
+	 ----| Key Share 0: 	 4a214978 d031e325 ae9c367b 0c936377 68eb15f7 f60cfb3c 4a9776b1 073c2e87 
+	 ----| Key Share 1: 	 8e1440ec 6d097132 3e1eb7f8 08a68d26 e844a1ee 482ec630 53b1cb84 0d6b3648 
+	 ----| Initialization vector:         	 5d07ab6d aaadcafa cc8a36ae 0d807972 
+	 ----| key_mask: 	 1 |----	  	
+	 ----| Data Length: 	  0 |----	  	
+	 ----| Input data:  	 00000000000000230fd22840eaa6ffef |----	 
+	 ----| Output data: 	 00000000000000000000000000000000 |----	 
+	 
+	 split message: 0
+UVM_INFO @  10914975 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @  10914975 ps: (aes_scoreboard.sv:410) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| data_in_vld? 0, key clean? 1, IV clean? 1
+UVM_INFO @  10956642 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 00
+UVM_INFO @  10956642 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @  11039976 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @  11039976 ps: (aes_scoreboard.sv:410) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| data_in_vld? 0, key clean? 1, IV clean? 1
+UVM_INFO @  11081643 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 10
+UVM_INFO @  11081643 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @  11164977 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @  11164977 ps: (aes_scoreboard.sv:410) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| data_in_vld? 0, key clean? 1, IV clean? 1
+UVM_INFO @  11206644 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 10
+UVM_INFO @  11206644 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @  11289978 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @  11289978 ps: (aes_scoreboard.sv:410) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| data_in_vld? 0, key clean? 1, IV clean? 1
+UVM_INFO @  11331645 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 10
+UVM_INFO @  11331645 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @  11414979 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @  11414979 ps: (aes_scoreboard.sv:410) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| data_in_vld? 0, key clean? 1, IV clean? 1
+UVM_INFO @  11456646 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 10
+UVM_INFO @  11456646 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @  11539980 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @  11539980 ps: (aes_scoreboard.sv:410) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| data_in_vld? 0, key clean? 1, IV clean? 1
+UVM_INFO @  11581647 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 19
+UVM_INFO @  11581647 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @  11664981 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @  11664981 ps: (aes_scoreboard.sv:410) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| data_in_vld? 0, key clean? 1, IV clean? 1
+UVM_INFO @  11706648 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - data_out_3 data 99e557f7
+UVM_INFO @  11789982 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @  11789982 ps: (aes_scoreboard.sv:410) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| data_in_vld? 0, key clean? 1, IV clean? 1
+UVM_INFO @  11831649 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - data_out_2 data e8b410ef
+UVM_INFO @  11914983 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @  11914983 ps: (aes_scoreboard.sv:410) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| data_in_vld? 0, key clean? 1, IV clean? 1
+UVM_INFO @  11956650 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - data_out_1 data ba0a9223
+UVM_INFO @  12039984 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @  12039984 ps: (aes_scoreboard.sv:410) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| data_in_vld? 0, key clean? 1, IV clean? 1
+UVM_INFO @  12081651 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - data_out_0 data 1565fffa
+UVM_INFO @  12081651 ps: (aes_scoreboard.sv:644) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] rebuilding AES_CBC message, adding data block #1
+UVM_INFO @  12164985 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @  12164985 ps: (aes_scoreboard.sv:410) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| data_in_vld? 0, key clean? 1, IV clean? 1
+UVM_INFO @  12206652 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 11
+UVM_INFO @  12206652 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @  12289986 ps: (aes_scoreboard.sv:228) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+Write to Trigger register observed: 0x00000006
+UVM_INFO @  12289986 ps: (aes_scoreboard.sv:257) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] splitting message
+UVM_INFO @  12289986 ps: (aes_scoreboard.sv:259) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| clearing KEY
+UVM_INFO @  12289986 ps: (aes_scoreboard.sv:260) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| clearing IV
+UVM_INFO @  12289986 ps: (aes_scoreboard.sv:261) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| clearing DATA_IN
+UVM_INFO @  12289986 ps: (aes_scoreboard.sv:265) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| clearing DATA_OUT
+UVM_INFO @  12289986 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @  12414987 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @  12456654 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 10
+UVM_INFO @  12456654 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @  12539988 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @  12581655 ps: (aes_seq_item.sv:159) [aes_sequence_item] Key Mask 1
+UVM_INFO @  12581655 ps: (aes_seq_item.sv:159) [aes_sequence_item] Key Mask 1
+UVM_INFO @  12581655 ps: (aes_seq_item.sv:159) [aes_sequence_item] Key Mask 1
+UVM_INFO @  12581655 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 11
+UVM_INFO @  12581655 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @  12664989 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @  12706656 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 11
+UVM_INFO @  12706656 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @  12789990 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @  12831657 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 11
+UVM_INFO @  12831657 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @  12914991 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @  12956658 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 11
+UVM_INFO @  12956658 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @  13039992 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CBC
+UVM_INFO @  13081659 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 11
+UVM_INFO @  13081659 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @  13164993 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  13289994 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  13414995 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  13456662 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 10
+UVM_INFO @  13456662 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @  13539996 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  13581663 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 10
+UVM_INFO @  13581663 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @  13664997 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  13706664 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 10
+UVM_INFO @  13706664 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @  13789998 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  13831665 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 10
+UVM_INFO @  13831665 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @  13914999 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  13956666 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 10
+UVM_INFO @  13956666 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @  14040000 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  14081667 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 11
+UVM_INFO @  14081667 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @  14165001 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  14248335 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  14331669 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  14415003 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  14498337 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  14581671 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  14665005 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  14748339 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  14831673 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  14915007 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  14998341 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  15081675 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  15165009 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  15248343 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  15331677 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  15415011 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  15498345 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  15581679 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  15665013 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  15748347 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  15831681 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  15873348 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 11
+UVM_INFO @  15873348 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @  15956682 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  16040016 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  16123350 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  16206684 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  16290018 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  16331685 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 01
+UVM_INFO @  16331685 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @  16415019 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  16456686 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 01
+UVM_INFO @  16456686 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @  16540020 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  16623354 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  16706688 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  16790022 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  16873356 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  16915023 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 01
+UVM_INFO @  16915023 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @  16998357 ps: (aes_scoreboard.sv:228) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+Write to Trigger register observed: 0x00000006
+UVM_INFO @  16998357 ps: (aes_scoreboard.sv:259) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| clearing KEY
+UVM_INFO @  16998357 ps: (aes_scoreboard.sv:260) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| clearing IV
+UVM_INFO @  16998357 ps: (aes_scoreboard.sv:261) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| clearing DATA_IN
+UVM_INFO @  16998357 ps: (aes_scoreboard.sv:265) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| clearing DATA_OUT
+UVM_INFO @  16998357 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  17123358 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  17165025 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 00
+UVM_INFO @  17165025 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @  17248359 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  17290026 ps: (aes_seq_item.sv:159) [aes_sequence_item] Key Mask 1
+UVM_INFO @  17290026 ps: (aes_seq_item.sv:159) [aes_sequence_item] Key Mask 1
+UVM_INFO @  17290026 ps: (aes_seq_item.sv:159) [aes_sequence_item] Key Mask 1
+UVM_INFO @  17290026 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 01
+UVM_INFO @  17290026 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @  17373360 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  17415027 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 01
+UVM_INFO @  17415027 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @  17498361 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  17540028 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 01
+UVM_INFO @  17540028 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @  17623362 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  17665029 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 01
+UVM_INFO @  17665029 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @  17748363 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  17873364 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  17998365 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  18123366 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  18248367 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  18290034 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 11
+UVM_INFO @  18290034 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @  18373368 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  18415035 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 11
+UVM_INFO @  18415035 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @  18498369 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  18581703 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  18665037 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  18748371 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  18831705 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  18915039 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  18998373 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  19081707 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  19165041 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  19248375 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  19331709 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  19415043 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  19498377 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  19581711 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  19665045 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  19748379 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  19831713 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  19915047 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  19998381 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  20081715 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  20165049 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  20206716 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 10
+UVM_INFO @  20206716 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @  20290050 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  20331717 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 10
+UVM_INFO @  20331717 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @  20415051 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  20456718 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 10
+UVM_INFO @  20456718 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @  20540052 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  20581719 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 10
+UVM_INFO @  20581719 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @  20665053 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  20706720 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 11
+UVM_INFO @  20706720 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @  20790054 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  20873388 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  20956722 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  21040056 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  21123390 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  21165057 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 01
+UVM_INFO @  21165057 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @  21248391 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  21290058 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 01
+UVM_INFO @  21290058 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @  21290058 ps: (aes_seq_item.sv:159) [aes_sequence_item] Key Mask 1
+UVM_INFO @  21290058 ps: (aes_seq_item.sv:159) [aes_sequence_item] Key Mask 1
+UVM_INFO @  21290058 ps: (aes_seq_item.sv:159) [aes_sequence_item] Key Mask 1
+UVM_INFO @  21373392 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  21456726 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  21540060 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  21623394 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  21706728 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  21748395 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 01
+UVM_INFO @  21748395 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @  21831729 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  21873396 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 01
+UVM_INFO @  21873396 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @  21956730 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  21998397 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 01
+UVM_INFO @  21998397 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @  22081731 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  22123398 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 01
+UVM_INFO @  22123398 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @  22206732 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  22331733 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  22456734 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  22498401 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 10
+UVM_INFO @  22498401 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @  22581735 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  22623402 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 10
+UVM_INFO @  22623402 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @  22706736 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  22748403 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 10
+UVM_INFO @  22748403 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @  22831737 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  22873404 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 10
+UVM_INFO @  22873404 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @  22956738 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  22998405 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 10
+UVM_INFO @  22998405 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @  23081739 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  23123406 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 11
+UVM_INFO @  23123406 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @  23206740 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  23331741 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  23456742 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  23581743 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  23706744 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  23831745 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  23956746 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  24081747 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  24206748 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  24331749 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  24456750 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  24581751 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  24706752 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  24831753 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  24956754 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  25081755 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  25206756 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  25331757 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  25456758 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  25581759 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  25706760 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  25748427 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 11
+UVM_INFO @  25748427 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @  25831761 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  25956762 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  26081763 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  26206764 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  26331765 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  26373432 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 01
+UVM_INFO @  26373432 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @  26456766 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  26498433 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 01
+UVM_INFO @  26498433 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @  26581767 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  26706768 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  26831769 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  26956770 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  27081771 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  27123438 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 01
+UVM_INFO @  27123438 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @  27206772 ps: (aes_scoreboard.sv:228) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+Write to Trigger register observed: 0x00000006
+UVM_INFO @  27206772 ps: (aes_scoreboard.sv:259) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| clearing KEY
+UVM_INFO @  27206772 ps: (aes_scoreboard.sv:260) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| clearing IV
+UVM_INFO @  27206772 ps: (aes_scoreboard.sv:261) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| clearing DATA_IN
+UVM_INFO @  27206772 ps: (aes_scoreboard.sv:265) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| clearing DATA_OUT
+UVM_INFO @  27206772 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  27331773 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  27373440 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 00
+UVM_INFO @  27373440 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @  27456774 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  27498441 ps: (aes_seq_item.sv:159) [aes_sequence_item] Key Mask 1
+UVM_INFO @  27498441 ps: (aes_seq_item.sv:159) [aes_sequence_item] Key Mask 1
+UVM_INFO @  27498441 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 01
+UVM_INFO @  27498441 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @  27581775 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  27623442 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 01
+UVM_INFO @  27623442 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @  27706776 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  27748443 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 01
+UVM_INFO @  27748443 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @  27831777 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  27873444 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 01
+UVM_INFO @  27873444 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @  27956778 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  28081779 ps: (aes_scoreboard.sv:426) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| Received illegal AES_MODE setting, reverting to AES_NONE
+UVM_INFO @  28206780 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CFB
+UVM_INFO @  28331781 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CFB
+UVM_INFO @  28456782 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CFB
+UVM_INFO @  28581783 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CFB
+UVM_INFO @  28706784 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CFB
+UVM_INFO @  28831785 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CFB
+UVM_INFO @  28956786 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CFB
+UVM_INFO @  28998453 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 11
+UVM_INFO @  28998453 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @  29081787 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CFB
+UVM_INFO @  29123454 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 11
+UVM_INFO @  29123454 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @  29206788 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CFB
+UVM_INFO @  29331789 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CFB
+UVM_INFO @  29456790 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CFB
+UVM_INFO @  29581791 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CFB
+UVM_INFO @  29706792 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CFB
+UVM_INFO @  29831793 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CFB
+UVM_INFO @  29956794 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CFB
+UVM_INFO @  30081795 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CFB
+UVM_INFO @  30206796 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CFB
+UVM_INFO @  30331797 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CFB
+UVM_INFO @  30456798 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CFB
+UVM_INFO @  30581799 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CFB
+UVM_INFO @  30706800 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CFB
+UVM_INFO @  30831801 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CFB
+UVM_INFO @  30956802 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CFB
+UVM_INFO @  31081803 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CFB
+UVM_INFO @  31206804 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CFB
+UVM_INFO @  31331805 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CFB
+UVM_INFO @  31456806 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CFB
+UVM_INFO @  31581807 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CFB
+UVM_INFO @  31706808 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CFB
+UVM_INFO @  31748475 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 10
+UVM_INFO @  31748475 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @  31831809 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CFB
+UVM_INFO @  31873476 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 10
+UVM_INFO @  31873476 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @  31956810 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CFB
+UVM_INFO @  31998477 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 10
+UVM_INFO @  31998477 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @  32081811 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CFB
+UVM_INFO @  32123478 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 10
+UVM_INFO @  32123478 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @  32206812 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CFB
+UVM_INFO @  32248479 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 10
+UVM_INFO @  32248479 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @  32331813 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CFB
+UVM_INFO @  32373480 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 11
+UVM_INFO @  32373480 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @  32456814 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CFB
+UVM_INFO @  32581815 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CFB
+UVM_INFO @  32706816 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CFB
+UVM_INFO @  32831817 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CFB
+UVM_INFO @  32831817 ps: (aes_scoreboard.sv:436) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 AES INPUT ITEM RECEIVED - 
+ 
+	 ----| AES SEQUENCE ITEM                                  |----	 
+	 ----| Item Type:    	 AES_CFG                          |----	 
+	 ----| AES Mode:    	 AES_CFB                          |----	 
+	 ----| Operation:    	 INVALID                          |----	 
+	 ----| Key len:    	 256b  	(111)                           |----	 
+	 ----| Key Share 0: 	 510f998c 416f9217 69251e30 2cf6d936 0ce4bc97 1152a127 a251c7ce 49cad940 
+	 ----| Key Share 1: 	 1480020e 092369f7 5508c083 c6f70c70 52bb6522 46fe4686 5887b1df 759b3080 
+	 ----| Initialization vector:         	 b9b865c1 38d8b180 1b6e227c 387e0f9e 
+	 ----| key_mask: 	 1 |----	  	
+	 ----| Data Length: 	  0 |----	  	
+	 ----| Input data:  	 0000006a00000020000000aa00000045 |----	 
+	 ----| Output data: 	 96d0c75b96d0c75b96d0c75b96d0c75b |----	 
+	 
+	 split message: 0
+UVM_INFO @  32956818 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CFB
+UVM_INFO @  32956818 ps: (aes_scoreboard.sv:410) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| data_in_vld? 0, key clean? 1, IV clean? 1
+UVM_INFO @  32998485 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 10
+UVM_INFO @  32998485 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @  33081819 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CFB
+UVM_INFO @  33081819 ps: (aes_scoreboard.sv:410) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| data_in_vld? 0, key clean? 1, IV clean? 1
+UVM_INFO @  33123486 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 10
+UVM_INFO @  33123486 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @  33206820 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CFB
+UVM_INFO @  33206820 ps: (aes_scoreboard.sv:410) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| data_in_vld? 0, key clean? 1, IV clean? 1
+UVM_INFO @  33248487 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 10
+UVM_INFO @  33248487 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @  33331821 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CFB
+UVM_INFO @  33331821 ps: (aes_scoreboard.sv:410) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| data_in_vld? 0, key clean? 1, IV clean? 1
+UVM_INFO @  33373488 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 10
+UVM_INFO @  33373488 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @  33456822 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CFB
+UVM_INFO @  33456822 ps: (aes_scoreboard.sv:410) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| data_in_vld? 0, key clean? 1, IV clean? 1
+UVM_INFO @  33498489 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 10
+UVM_INFO @  33498489 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @  33581823 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CFB
+UVM_INFO @  33581823 ps: (aes_scoreboard.sv:410) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| data_in_vld? 0, key clean? 1, IV clean? 1
+UVM_INFO @  33623490 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 19
+UVM_INFO @  33623490 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @  33623490 ps: (aes_seq_item.sv:159) [aes_sequence_item] Key Mask 1
+UVM_INFO @  33623490 ps: (aes_seq_item.sv:159) [aes_sequence_item] Key Mask 1
+UVM_INFO @  33706824 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CFB
+UVM_INFO @  33706824 ps: (aes_scoreboard.sv:410) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| data_in_vld? 0, key clean? 1, IV clean? 1
+UVM_INFO @  33748491 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - data_out_2 data a92b9d5b
+UVM_INFO @  33790158 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CFB
+UVM_INFO @  33790158 ps: (aes_scoreboard.sv:410) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| data_in_vld? 0, key clean? 1, IV clean? 1
+UVM_INFO @  33831825 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - data_out_0 data df393c94
+UVM_INFO @  33873492 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CFB
+UVM_INFO @  33873492 ps: (aes_scoreboard.sv:410) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| data_in_vld? 0, key clean? 1, IV clean? 1
+UVM_INFO @  33915159 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - data_out_3 data f15106bc
+UVM_INFO @  33956826 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CFB
+UVM_INFO @  33956826 ps: (aes_scoreboard.sv:410) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| data_in_vld? 0, key clean? 1, IV clean? 1
+UVM_INFO @  33998493 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - data_out_1 data d76f07ba
+UVM_INFO @  33998493 ps: (aes_scoreboard.sv:627) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] adding AES_CBC message item of size 32 to msg_fifo
+UVM_INFO @  33998493 ps: (aes_scoreboard.sv:640) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] rebuilding AES_CFB message, adding start item
+UVM_INFO @  33998493 ps: (aes_scoreboard.sv:764) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| printing MESSAGE 
+	 ----| AES MESSAGE ITEM
+	 ----| 
+	 ----| Message Length:       32
+	 ----| AAD Length:           0
+	 ----| Operation:            AES_DEC
+	 ----| Mode:                 AES_CBC
+	 ----| Key Length:           010
+	 ----| Key Share 0:          4a214978 d031e325 ae9c367b 0c936377 68eb15f7 f60cfb3c 4a9776b1 073c2e87 
+	 ----| Key Share 1:          8e1440ec 6d097132 3e1eb7f8 08a68d26 e844a1ee 482ec630 53b1cb84 0d6b3648 
+	 ----| Key Mask:             0
+	 ----| Initialization vector: 5d07ab6d aaadcafa cc8a36ae 0d807972 
+	 ----| Sideload:             0
+	 ----| Manual Operation:     0
+	
+UVM_INFO @  33998493 ps: (aes_scoreboard.sv:806) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----|   MESSAGE #0 MATCHED  AES_CBC  |-----
+UVM_INFO @  34040160 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CFB
+UVM_INFO @  34040160 ps: (aes_scoreboard.sv:410) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| data_in_vld? 0, key clean? 1, IV clean? 1
+UVM_INFO @  34081827 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 11
+UVM_INFO @  34081827 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @  34165161 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CFB
+UVM_INFO @  34165161 ps: (aes_scoreboard.sv:410) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| data_in_vld? 0, key clean? 1, IV clean? 1
+UVM_INFO @  34206828 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 11
+UVM_INFO @  34206828 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @  34290162 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CFB
+UVM_INFO @  34290162 ps: (aes_scoreboard.sv:410) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| data_in_vld? 0, key clean? 1, IV clean? 1
+UVM_INFO @  34331829 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 11
+UVM_INFO @  34331829 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @  34415163 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CFB
+UVM_INFO @  34540164 ps: (aes_scoreboard.sv:397) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_CFB
+UVM_INFO @  34665165 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @  34790166 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @  34915167 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @  35040168 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @  35165169 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @  35290170 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @  35415171 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @  35456838 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 10
+UVM_INFO @  35456838 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @  35540172 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @  35581839 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 10
+UVM_INFO @  35581839 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @  35665173 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @  35706840 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 10
+UVM_INFO @  35706840 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @  35790174 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @  35831841 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 10
+UVM_INFO @  35831841 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @  35915175 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @  35956842 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 11
+UVM_INFO @  35956842 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @  36040176 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @  36123510 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @  36206844 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @  36290178 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @  36373512 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @  36456846 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @  36540180 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @  36623514 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @  36706848 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @  36790182 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @  36873516 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @  36956850 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @  37040184 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @  37123518 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @  37206852 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @  37290186 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @  37373520 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @  37415187 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 11
+UVM_INFO @  37415187 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @  37498521 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @  37581855 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @  37665189 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @  37748523 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @  37748523 ps: (aes_scoreboard.sv:436) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 AES INPUT ITEM RECEIVED - 
+ 
+	 ----| AES SEQUENCE ITEM                                  |----	 
+	 ----| Item Type:    	 AES_CFG                          |----	 
+	 ----| AES Mode:    	 AES_ECB                          |----	 
+	 ----| Operation:    	 INVALID                          |----	 
+	 ----| Key len:    	 128b  	(001)                           |----	 
+	 ----| Key Share 0: 	 dd373ec4 bc6d7073 0df3d641 d80d7104 d09f7d2e ab795dc4 850b58c7 30195dc0 
+	 ----| Key Share 1: 	 00e9f119 2c6272ca c361e096 c59e2411 1cee73e1 1e2b05d3 82efa25d f15b09f5 
+	 ----| Initialization vector:         	 b9b865c1 38d8b180 1b6e227c 387e0f9e 
+	 ----| key_mask: 	 1 |----	  	
+	 ----| Data Length: 	  0 |----	  	
+	 ----| Input data:  	 0000007800000090000000e7000000c7 |----	 
+	 ----| Output data: 	 96d0c75b96d0c75b96d0c75b96d0c75b |----	 
+	 
+	 split message: 0
+UVM_INFO @  37831857 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @  37831857 ps: (aes_scoreboard.sv:382) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| data_in_vld? 0, key clean? 1
+UVM_INFO @  37873524 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 00
+UVM_INFO @  37873524 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @  37956858 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @  37956858 ps: (aes_scoreboard.sv:382) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| data_in_vld? 0, key clean? 1
+UVM_INFO @  37998525 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 10
+UVM_INFO @  37998525 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @  38081859 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @  38081859 ps: (aes_scoreboard.sv:382) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| data_in_vld? 0, key clean? 1
+UVM_INFO @  38123526 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 10
+UVM_INFO @  38123526 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @  38206860 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @  38206860 ps: (aes_scoreboard.sv:382) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| data_in_vld? 0, key clean? 1
+UVM_INFO @  38248527 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 10
+UVM_INFO @  38248527 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 0 
+	 output lost 0  
+UVM_INFO @  38331861 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @  38331861 ps: (aes_scoreboard.sv:382) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| data_in_vld? 0, key clean? 1
+UVM_INFO @  38373528 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - status data 19
+UVM_INFO @  38373528 ps: (aes_scoreboard.sv:496) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ---| Status read: 
+	 idle 1 
+	 output lost 0  
+UVM_INFO @  38456862 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @  38456862 ps: (aes_scoreboard.sv:382) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| data_in_vld? 0, key clean? 1
+UVM_INFO @  38498529 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - data_out_3 data d8e03eba
+UVM_INFO @  38581863 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @  38581863 ps: (aes_scoreboard.sv:382) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| data_in_vld? 0, key clean? 1
+UVM_INFO @  38623530 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - data_out_1 data a4b1f645
+UVM_INFO @  38706864 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @  38706864 ps: (aes_scoreboard.sv:382) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| data_in_vld? 0, key clean? 1
+UVM_INFO @  38748531 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - data_out_0 data d16ee247
+UVM_INFO @  38831865 ps: (aes_scoreboard.sv:371) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| AES Mode: AES_ECB
+UVM_INFO @  38831865 ps: (aes_scoreboard.sv:382) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| data_in_vld? 0, key clean? 1
+UVM_INFO @  38873532 ps: (aes_scoreboard.sv:464) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| SAW READ - data_out_2 data 968dc7ca
+UVM_INFO @  38873532 ps: (aes_scoreboard.sv:627) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] adding AES_CFB message item of size 16 to msg_fifo
+UVM_INFO @  38873532 ps: (aes_scoreboard.sv:640) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] rebuilding AES_ECB message, adding start item
+UVM_INFO @  38873532 ps: (aes_scoreboard.sv:764) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard] 
+	 ----| printing MESSAGE 
+	 ----| AES MESSAGE ITEM
+	 ----| 
+	 ----| Message Length:       16
+	 ----| AAD Length:           0
+	 ----| Operation:            AES_ENC
+	 ----| Mode:                 AES_CFB
+	 ----| Key Length:           100
+	 ----| Key Share 0:          510f998c 416f9217 69251e30 2cf6d936 0ce4bc97 1152a127 a251c7ce 49cad940 
+	 ----| Key Share 1:          1480020e 092369f7 5508c083 c6f70c70 52bb6522 46fe4686 5887b1df 759b3080 
+	 ----| Key Mask:             0
+	 ----| Initialization vector: b9b865c1 38d8b180 1b6e227c 387e0f9e 
+	 ----| Sideload:             0
+	 ----| Manual Operation:     0
+	
+UVM_FATAL @  38873532 ps: (aes_scoreboard.sv:782) uvm_test_top.env.scoreboard [uvm_test_top.env.scoreboard]  # 1  
+	 	 TEST FAILED MESSAGES DID NOT MATCH 
+ 
+	           0 45 	 94 	 51 	 0
+	           1 00 	 3c 	 bb 	 0
+	           2 00 	 39 	 f9 	 0
+	           3 00 	 df 	 b8 	 0
+	           4 aa 	 ba 	 93 	 0
+	           5 00 	 07 	 1d 	 0
+	           6 00 	 6f 	 47 	 0
+	           7 00 	 d7 	 1a 	 0
+	           8 20 	 5b 	 73 	 0
+	           9 00 	 9d 	 25 	 0
+	          10 00 	 2b 	 94 	 0
+	          11 00 	 a9 	 02 	 0
+	          12 6a 	 bc 	 e5 	 0
+	          13 00 	 06 	 1e 	 0
+	          14 00 	 51 	 0b 	 0
+	          15 00 	 f1 	 71 	 0
+
+	 ----| ACTUAL OUTPUT DID NOT MATCH PREDICTED OUTPUT |----
+	 ----| FAILED AT BYTE #0 	 ACTUAL: 0x94 	 PREDICTED: 0x51  
+
+UVM_INFO @  38873532 ps: (uvm_report_catcher.svh:705) [UVM/REPORT/CATCHER] 
+--- UVM Report catcher Summary ---
+
+
+Number of demoted UVM_FATAL reports  :    0
+Number of demoted UVM_ERROR reports  :    0
+Number of demoted UVM_WARNING reports:    0
+Number of caught UVM_FATAL reports   :    0
+Number of caught UVM_ERROR reports   :    0
+Number of caught UVM_WARNING reports :    0
+
+UVM_INFO @  38873532 ps: (uvm_report_server.svh:847) [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+Quit count :     0 of     1
+** Report counts by severity
+UVM_INFO :  662
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    1
+** Report counts by id
+[RNTST]     1
+[UVM/REPORT/CATCHER]     1
+[aes_sequence_item]    16
+[cfg]     3
+[uvm_test_top.env.scoreboard]   641
+[uvm_test_top.env.virtual_sequencer.aes_stress_vseq]     1
+
+
+TEST FAILED CHECKS
+ _____         _      __       _ _          _ _ 
+|_   _|__  ___| |_   / _| __ _(_) | ___  __| | |
+  | |/ _ \/ __| __| | |_ / _` | | |/ _ \/ _` | |
+  | |  __/\__ \ |_  |  _| (_| | | |  __/ (_| |_|
+  |_|\___||___/\__| |_|  \__,_|_|_|\___|\__,_(_)
+
+** Note: $finish    : /cadtools/mentor/Questa_2025.2/questasim/verilog_src/uvm-1.2/src/base/uvm_root.svh(135)
+   Time: 38873532 ps  Iteration: 18  Region: /aes_env_pkg::aes_scoreboard::run_phase
+End time: 17:20:37 on Sep 29,2026, Elapsed time: 0:00:05
+Errors: 0, Warnings: 7
+End time: 17:20:37 on Sep 29,2026, Elapsed time: 0:00:06
+*** Summary *********************************************
+    qrun: Errors:   0, Warnings:   0
+    vsim: Errors:   0, Warnings:  49
+  Totals: Errors:   0, Warnings:  49
+
+[make]: post_run
+
+[make]: run_result
